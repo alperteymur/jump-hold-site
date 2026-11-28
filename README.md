@@ -2,14 +2,14 @@
 
 GitHub Pages host for:
 - Privacy / support page (`index.html`)
-- AdMob [`app-ads.txt`](./app-ads.txt) (project path)
+- AdMob [`app-ads.txt`](./app-ads.txt) (project-path copy)
 
 Live privacy/support: https://alperteymur.github.io/jump-hold-site/
 
-## AdMob crawl note
+## AdMob crawl
 
-AdMob does **not** fetch the project-path file. It takes the store listing Support URL hostname and requests:
+AdMob takes the store listing Support URL hostname and fetches the **root** file:
 
 `https://alperteymur.github.io/app-ads.txt`
 
-That root file must come from a **user** GitHub Pages repo named `alperteymur.github.io` (or a custom domain). The file under `/jump-hold-site/app-ads.txt` alone is not enough for verification.
+That URL is **live** (user Pages repo [`alperteymur.github.io`](https://github.com/alperteymur/alperteymur.github.io), `main` `/`). Project-path `…/jump-hold-site/app-ads.txt` alone is not enough for verification.
